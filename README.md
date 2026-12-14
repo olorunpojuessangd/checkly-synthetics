@@ -1,3 +1,16 @@
+## Getting started
+
+1. Install [Node.js](https://nodejs.org) (LTS version).
+2. Clone the repo and open the folder:
+   git clone https://github.com/olorunpojuessangd/checkly-synthetics.git
+   cd checkly-synthetics
+3. Install dependencies: `npm install`
+4. Log in to Checkly: `npx checkly login`
+5. Add your API token as a secret: `npx checkly env add API_TOKEN <your-token> --secret`
+6. Run the checks once: `npx checkly test --record`
+7. Deploy them as monitors: `npx checkly deploy`
+
+
 # Raccoon Synthetics: Checkly Monitoring as Code
 
 This repository runs all of your synthetic monitoring on Checkly, defined in code and deployed with the Checkly CLI. It includes your two Playwright checks (now fixed and passing), API checks generated automatically from a JSON file, two check groups, and email alerts for any failure.
